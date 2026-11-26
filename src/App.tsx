@@ -1,16 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { Printer } from 'lucide-react';
-import { SubmissionDocument } from './components/SubmissionDocument';
 import { EcoleWireframeDesktop } from './components/EcoleWireframeDesktop';
 import { EcoleWireframeMobile } from './components/EcoleWireframeMobile';
 import { AdmissionArtboards } from './components/AdmissionArtboards';
 import { DesignSpecsSection } from './components/DesignSpecsSection';
 import { USABILITY_ISSUES, CONVERSION_JOURNEY, VERIFIED_URLS } from './data/uxReportData';
 
-type ViewTab = 'submission' | 'audit' | 'desktop' | 'mobile-enquiry' | 'specs';
+type ViewTab = 'audit' | 'desktop' | 'mobile-enquiry' | 'specs';
 
 const NAV_TABS: { id: ViewTab; label: string }[] = [
-  { id: 'submission', label: 'Submission' },
   { id: 'audit', label: 'UX Audit' },
   { id: 'desktop', label: 'Desktop Wireframe' },
   { id: 'mobile-enquiry', label: 'Mobile & Enquiry' },
@@ -18,7 +16,7 @@ const NAV_TABS: { id: ViewTab; label: string }[] = [
 ];
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<ViewTab>('submission');
+  const [activeTab, setActiveTab] = useState<ViewTab>('audit');
   const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
@@ -47,7 +45,7 @@ export default function App() {
           {/* Zone 1: Single text element wordmark */}
           <button
             type="button"
-            onClick={() => handleTabChange('submission')}
+            onClick={() => handleTabChange('audit')}
             className="font-serif text-base sm:text-lg font-bold tracking-tight text-[#0F2342] whitespace-nowrap shrink-0 cursor-pointer"
           >
             Ecoleeduads · UX Case Study
@@ -113,8 +111,6 @@ export default function App() {
 
       {/* Main Active Workspace */}
       <div className="flex-1">
-        {activeTab === 'submission' && <SubmissionDocument onJumpTab={handleTabChange} />}
-
         {activeTab === 'audit' && (
           <div className="max-w-[1200px] mx-auto px-4 sm:px-8 py-10 space-y-12">
             <div className="space-y-2 border-b border-stone-200 pb-6">
