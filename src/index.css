@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-950: #09162B;
+  --color-navy-900: #0F2342;
+  --color-navy-800: #17335E;
+  --color-gold-600: #A37828;
+  --color-gold-500: #C4963E;
+  --color-gold-400: #D8B268;
+  --color-paper: #FAF8F4;
+  --color-limestone: #F2EFE8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    text-wrap: balance;
+  }
+}
+
+/* Custom hairline utility & print optimization */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F2342 !important;
+  }
+  .print-break-before {
+    break-before: page;
+  }
+}
