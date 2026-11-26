@@ -4,7 +4,9 @@ A responsive React-based UI/UX case study and redesign concept for **Ecole Globa
 
 ## Live Demo
 
-**[View the live website on Vercel](https://ecole-global-vishwajeet9.vercel.app/)**
+**[View the live website on Vercel](https://ecole-global.vercel.app)**
+
+[![Vercel Deployment](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://ecole-global.vercel.app)
 
 ## Project Overview
 
@@ -12,7 +14,6 @@ This project presents a parent-focused UX audit and redesigned website experienc
 
 ## What's Included
 
-- **Submission:** Structured internship assignment report.
 - **UX Audit:** First-impression and navigation review, usability issues, and proposed solutions.
 - **Desktop Wireframe:** Redesigned school homepage experience.
 - **Mobile & Enquiry:** Responsive mobile concept and admission enquiry artboards.
